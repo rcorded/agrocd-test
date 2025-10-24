@@ -9,9 +9,9 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/bakavets/k8s-lessons.git
-    targetRevision: master
-    path: lesson-30/charts/demo
+    repoURL: https://github.com/rcorded/agrocd-test.git
+    targetRevision: main
+    path: charts/demo
 
     helm:
       # Extra parameters to set (same as setting through values.yaml, but these take precedence)

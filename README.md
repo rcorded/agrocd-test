@@ -18,5 +18,6 @@ localhost:8080
   password: 
 
 kubectl apply -f argocd/projects/
+kubectl apply -f argocd/applications/kuber.yaml
 
 
